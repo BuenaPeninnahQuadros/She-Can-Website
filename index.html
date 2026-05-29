@@ -1,0 +1,190 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>She Can Foundation</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+    <div class="logo">
+        <img src="https://media.licdn.com/dms/image/v2/D4D0BAQGppkfEMwFkIg/company-logo_200_200/company-logo_200_200/0/1690980088760?e=2147483647&v=beta&t=-hmjcdM8c7bBfxUpyCy7gIDD5XX0qVUJ7XpKW8Y2lVg">
+        She Can Foundation
+    </div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#impact">Impact</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <button class="toggle" onclick="toggleMode()">
+        🌙 Mode
+    </button>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+    <div class="hero-content">
+
+        <img src="https://media.licdn.com/dms/image/v2/D4D0BAQGppkfEMwFkIg/company-logo_200_200/company-logo_200_200/0/1690980088760?e=2147483647&v=beta&t=-hmjcdM8c7bBfxUpyCy7gIDD5XX0qVUJ7XpKW8Y2lVg">
+
+        <h1>Empowering <span>Women</span>, Inspiring Change</h1>
+
+        <p>
+            She Can Foundation believes in building opportunities,
+            supporting dreams, and creating meaningful social impact
+            through education, empowerment, and community action.
+        </p>
+
+        <div class="hero-buttons">
+            <button class="btn primary" onclick="joinUs()">
+                Join Our Mission
+            </button>
+
+            <a href="#about">
+                <button class="btn secondary">
+                    Learn More
+                </button>
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT + CAROUSEL -->
+
+<section id="about">
+
+    <h2 class="title">About Us</h2>
+
+    <div class="about-box">
+        <p>
+            She Can Foundation is dedicated to uplifting and empowering
+            women through education, leadership opportunities, and
+            community support. Our mission is to create a future where
+            every woman feels confident, valued, and capable of driving
+            positive change in society.
+        </p>
+    </div>
+
+    <!-- CAROUSEL INSIDE ABOUT -->
+
+    <div class="carousel-section">
+
+        <h2 class="carousel-title">
+            Our Journey
+        </h2>
+
+        <div class="carousel-container">
+
+            <div class="carousel-slide" id="slide">
+
+                <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/Aq2NJ23MzBH2rx2j/1682903597510-ALpXVB4MoOSZr2xW.jpg">
+
+                <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=988,fit=crop/Aq2NJ23MzBH2rx2j/1682903599444-m5KPBaLG4LiW4P7B.jpg">
+
+                <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=505,fit=crop/Aq2NJ23MzBH2rx2j/untitled-design-6-YKbP4nXvKOuzqRbO.png">
+
+            </div>
+
+            <button class="prev" onclick="prevSlide()">❮</button>
+            <button class="next" onclick="nextSlide()">❯</button>
+
+        </div>
+
+        <div class="dots">
+            <span class="dot active-dot" onclick="goToSlide(0)"></span>
+            <span class="dot" onclick="goToSlide(1)"></span>
+            <span class="dot" onclick="goToSlide(2)"></span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- IMPACT -->
+
+<section id="impact">
+
+    <h2 class="title">Our Impact</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>📚 Education</h3>
+            <p>
+                Providing learning opportunities and encouraging lifelong growth.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>💪 Empowerment</h3>
+            <p>
+                Helping women discover leadership, confidence, and independence.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🌍 Community</h3>
+            <p>
+                Building strong networks and creating lasting social change.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CTA -->
+
+<section>
+
+    <div class="cta">
+        <h2>Together, We Rise</h2>
+
+        <p>
+            Be a part of our journey to create impact and inspire change.
+        </p>
+
+        <button class="btn secondary" onclick="joinUs()">
+            Become a Supporter
+        </button>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer id="contact">
+
+    <h3>She Can Foundation</h3>
+
+    <p>Empowering lives. Creating impact.</p>
+
+    <div class="socials">
+        <span>Instagram</span>
+        <span>LinkedIn</span>
+        <span>Email</span>
+    </div>
+
+    <p>© 2026 She Can Foundation. All Rights Reserved.</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+```
